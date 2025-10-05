@@ -17,7 +17,7 @@ import static org.junit.jupiter.api.Assertions.*;
 @Testcontainers // используем Testcontainers
 @TestMethodOrder(MethodOrderer.OrderAnnotation.class) // чтобы тесты шли по порядку
 class UserDAOTest {
-    // говорим создать докеру контейнер постгреса
+    // говорим создать докеру контейнер постгреса1
     @Container
     private static final PostgreSQLContainer<?> postgres =
             new PostgreSQLContainer<>("postgres:16-alpine")

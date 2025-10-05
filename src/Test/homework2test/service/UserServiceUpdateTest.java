@@ -26,7 +26,7 @@ class UserServiceUpdateTest {
     @Test
     @DisplayName("updateUserEmail: успешно обновляет email, если новый email валиден и свободен")
     void updateUserEmail_shouldUpdate_whenValidAndUnique() {
-        // Arrange
+        // Arrange!
         Long userId = 1L;
         String oldEmail = "old@mail.com";
         String newEmail = "new@mail.com";

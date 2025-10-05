@@ -32,7 +32,7 @@ class UserServiceDeleteTest {
         User user = new User("Артур", "artur@test.com", 25);
         user.setId(userId);
 
-        // Мокаем поведение DAO
+        // Мокаем поведение DAO!
         when(userDAO.getUserById(userId)).thenReturn(Optional.of(user));
         when(userDAO.deleteUser(userId)).thenReturn(true);
 

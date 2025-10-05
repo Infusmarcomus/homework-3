@@ -24,7 +24,7 @@ import org.slf4j.LoggerFactory;
 class UserServiceRegisterTest {
 
     /** registerUser
-     * МЕТОД РЕГИСТРАЦИИ ПОЛЬЗОВАТЕЛЯ
+     * МЕТОД РЕГИСТРАЦИИ ПОЛЬЗОВАТЕЛЯ!
      * */
     private static final Logger log = LoggerFactory.getLogger(UserServiceRegisterTest.class);
 

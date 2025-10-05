@@ -25,7 +25,7 @@ class UserServiceFindTest {
     private UserService userService;
 
     /** registerUser
-     * МЕТОД ПОИСКА ПОЛЬЗОВАТЕЛЯ
+     * МЕТОД ПОИСКА ПОЛЬЗОВАТЕЛЯ!
      * */
     @Test
     @DisplayName("findUserById: возвращает пользователя, если ID валиден и пользователь найден")
