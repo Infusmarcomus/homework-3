@@ -29,8 +29,6 @@ class UserDAOTest {
 
     @BeforeAll //Настраивает Hibernate под контейнер
     static void setUp() {
-        // Старт контейнера
-        postgres.start();
 
         // Настраиваем Hibernate для тестовой БД
         Configuration configuration = new Configuration();
@@ -47,11 +45,6 @@ class UserDAOTest {
 
         userDAO = new UserDAO();
         userDAO.setSessionFactory(sessionFactory);
-    }
-
-    @AfterAll // Останавливает и удаляет контейнер
-    static void tearDown() {
-        postgres.stop();
     }
 
 
